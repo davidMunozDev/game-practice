@@ -33,8 +33,19 @@ export default function HomePage() {
     try {
       const res = await fetch("/api/games");
       const data = await res.json();
-      setGames(data);
+      // Validar que data sea un array
+      if (Array.isArray(data)) {
+        setGames(data);
+      } else {
+        setGames([]);
+        setSnackbar({
+          open: true,
+          message: "Error al cargar los juegos",
+          severity: "error",
+        });
+      }
     } catch {
+      setGames([]);
       setSnackbar({
         open: true,
         message: "Error al cargar los juegos",

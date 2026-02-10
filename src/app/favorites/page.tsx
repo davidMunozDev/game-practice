@@ -27,8 +27,19 @@ export default function FavoritesPage() {
     try {
       const res = await fetch("/api/games");
       const data: Game[] = await res.json();
-      setGames(data.filter((g) => g.favorite));
+      // Validar que data sea un array
+      if (Array.isArray(data)) {
+        setGames(data.filter((g) => g.favorite));
+      } else {
+        setGames([]);
+        setSnackbar({
+          open: true,
+          message: "Error al cargar favoritos",
+          severity: "error",
+        });
+      }
     } catch {
+      setGames([]);
       setSnackbar({
         open: true,
         message: "Error al cargar favoritos",
