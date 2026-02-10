@@ -1,0 +1,54 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "platform": "Nintendo Switch",
+      "genre": "Aventura",
+      "releaseDate": "2023-05-12",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
+      "description": "Secuela de Breath of the Wild. Explora el vasto mundo de Hyrule con nuevas habilidades y descubre los secretos de las islas flotantes.",
+      "favorite": true
+    },
+    {
+      "id": 2,
+      "title": "God of War Ragnarök",
+      "platform": "PlayStation 5",
+      "genre": "Acción",
+      "releaseDate": "2022-11-09",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/e/ee/God_of_War_Ragnar%C3%B6k_cover.jpg",
+      "description": "Kratos y Atreus se embarcan en una épica aventura nórdica para enfrentar el Ragnarök y descubrir la verdad sobre el destino de los dioses.",
+      "favorite": false
+    },
+    {
+      "id": 3,
+      "title": "Elden Ring",
+      "platform": "PC",
+      "genre": "RPG",
+      "releaseDate": "2022-02-25",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
+      "description": "Un RPG de mundo abierto creado por FromSoftware en colaboración con George R.R. Martin. Explora las Tierras Intermedias y conviértete en el Señor de Elden.",
+      "favorite": false
+    },
+    {
+      "id": 4,
+      "title": "Hogwarts Legacy",
+      "platform": "PC",
+      "genre": "RPG",
+      "releaseDate": "2023-02-10",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/e/e8/Hogwarts_Legacy_cover_art.png",
+      "description": "Vive la experiencia de ser estudiante en Hogwarts en el siglo XIX. Explora lugares icónicos, aprende hechizos y descubre una historia original.",
+      "favorite": false
+    },
+    {
+      "id": 5,
+      "title": "Super Mario Odyssey",
+      "platform": "Nintendo Switch",
+      "genre": "Plataformas",
+      "releaseDate": "2017-10-27",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/8/8d/Super_Mario_Odyssey.jpg",
+      "description": "Mario viaja por todo el mundo con su nuevo compañero Cappy para rescatar a la princesa Peach de los planes de boda de Bowser.",
+      "favorite": false
+    }
+  ]
+}
